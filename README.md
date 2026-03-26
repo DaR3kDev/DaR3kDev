@@ -44,7 +44,7 @@ Mira mi [**Portafolio**](https://portafolio-opal-beta-55.vercel.app/)
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 <div align="center" style="line-height: 60px;">
   <img src="https://skillicons.dev/icons?i=vue,nextjs,react,astro" height="60" style="margin:10px;" alt="Framework icons" />
@@ -57,7 +57,7 @@ Mira mi [**Portafolio**](https://portafolio-opal-beta-55.vercel.app/)
 
 ---
 
-## 📈 Actualmente
+## Actualmente
 - Mejorando proyectos con **Vue.js y Next.js**  
 - Aprendiendo **Microservicios con Docker y Kubernetes**  
 - Buscando colaborar en proyectos open source relacionados con **seguridad y backend**  
@@ -88,7 +88,7 @@ Mira mi [**Portafolio**](https://portafolio-opal-beta-55.vercel.app/)
 
 ---
 
-##  Fun Facts
+## Fun Facts
 - Amante de la música  
 - Gamer en mis tiempos libres (RPGs y shooters)  
 
